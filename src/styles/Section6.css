@@ -1,0 +1,35 @@
+.section6{
+    background-color: #000;
+    overflow: hidden;
+}
+
+
+ .Section6btn{
+    border-radius: 0px;
+    border: 1px solid #fff;
+    font-size: medium;
+    background-color: #000;
+    color: #fff;
+    margin-top:60px;
+   
+}
+
+.Section6btn:hover{
+    background-color: #fff;
+    color: #000;
+}
+
+
+.section6btnrow{
+    height: 180px;
+}
+.section6 h1{
+    color: #ffffffe4;
+   padding-left: 100px;
+   padding-top: 30px;
+}
+.section6 p{
+   color: #ffffffcf;
+   font-size: 1.6rem;
+   padding-left: 30px;
+}

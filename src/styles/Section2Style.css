@@ -1,0 +1,148 @@
+.hero_section2 {
+    
+    position: relative;
+    padding-top:400px ;
+    height: 100%;
+    text-align: center;
+    background-color: black;
+    display: flex;
+    flex-wrap: wrap;
+  }
+ 
+  .scroll-reveal {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%; 
+  }
+  
+  .line1, .line2, .line3, .line4 {
+    font-size: 30px;
+   
+    flex-grow: 1;
+    flex-basis: 200;
+    
+  }
+ 
+
+
+ 
+
+ 
+  .line1{
+    
+    background-size: 0% 100%;
+    background-repeat: no-repeat;
+   
+    background-image: linear-gradient(90deg, white, white);
+    background-clip: text;
+    animation: scroll-reveal linear forwards;
+    animation-timeline: view();
+    animation-range-start: cover 20vh ;
+    animation-range-end: cover 26vh ;
+    
+  }
+  .line2{
+    background-size: 0% 100%;
+    background-repeat: no-repeat;
+   
+    background-image: linear-gradient(90deg, white, white);
+    background-clip: text;
+    animation: scroll-reveal linear forwards;
+    animation-timeline: view();
+    animation-range-start: cover 24vh ;
+    animation-range-end: cover 30vh ;
+  }
+  .line3{
+    background-size: 0% 100%;
+    background-repeat: no-repeat;
+   
+    background-image: linear-gradient(90deg, white, white);
+    background-clip: text;
+    animation: scroll-reveal linear forwards;
+    animation-timeline: view();
+    animation-range-start: cover 30vh ;
+    animation-range-end: cover 36vh ;
+  }
+  .line4{
+    background-size: 0% 100%;
+    background-repeat: no-repeat;
+   
+    background-image: linear-gradient(90deg, white, white);
+    background-clip: text;
+    animation: scroll-reveal linear forwards;
+    animation-timeline: view();
+    animation-range-start: cover 36vh ;
+    animation-range-end: cover 42vh ;
+  }
+  
+  .scroll-reveal > * {
+    font-family: var(--Poppins-font);
+    color: hsl(0 0% 100%/0.2);
+    margin: 0;
+    font-weight: 400;
+  
+  }
+  
+  @keyframes scroll-reveal {
+    to {
+      background-size: 100% 100%;
+      
+      
+      
+    }
+    
+  }
+
+  @media(max-width:2500px){
+    .scroll-reveal p{
+        font-size: 2.7rem;
+        
+    }
+    .hero_section2{
+      height: 100vh;
+    }
+    
+}
+@media(max-width:1000px){
+  .scroll-reveal p{
+        font-size: 2rem;
+    }
+    
+  }
+ 
+  @media(max-width:1000px){
+    .scroll-reveal p{
+        font-size: 2rem;
+    }
+    
+}
+@media(max-width:905px){
+  .scroll-reveal p{
+        font-size: 2rem;
+    }
+  }
+@media(max-width:805px){
+  .scroll-reveal p{
+        font-size: 1.5rem;
+    }
+  }
+  @media(max-width:600px){
+    .scroll-reveal p{
+        font-size: 1.3rem;
+    }
+    .hero_section2{
+      height: 20vh;
+    }
+    
+    
+}
+@media(max-width:500px){
+  .scroll-reveal p{
+      font-size: 1rem;
+  }}
+  .hero_section2{
+    height:20vh;
+  }
+

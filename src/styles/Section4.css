@@ -1,0 +1,38 @@
+.section4{
+    overflow: hidden;
+    width: 100%;
+    
+    height: 102vh;
+    background-color: #000;
+   padding-top: 50px;
+}
+.rotatevideo{
+    width: 300px;
+    height: 300px;
+}
+.Section4btn{
+    border-radius: 0px;
+    border: 1px solid #fff;
+    font-size: medium;
+    background-color: #000;
+    color: #fff;
+    margin-top:20px;
+    
+   
+}
+
+.Section4btn:hover{
+    background-color: #fff;
+    color: #000;
+}
+.section4 h1{
+    margin-top: 50px;
+    color: #ffffffd2;
+    font-size: 5rem;
+}
+
+.section4 p {
+    margin-top: 18px;
+    color: #ffffffad;
+    font-size:1.5rem;
+}

@@ -1,0 +1,103 @@
+.avatar{
+    border-radius: 100vw;
+    border: 5px solid white;
+    box-shadow: .25rem .25rem .5rem hsl(0 0% 0% / .2);
+    width: var(--avatar-size);
+    aspect-ratio: 1;
+    object-fit: cover;
+    transition: scale 500ms;
+    width: var(--avatar-size);
+   
+}
+.avatar:hover,
+.avatars:focus
+{
+    scale: 2;
+    z-index: 2;
+    
+
+}
+
+
+.section8{
+    background-color: #fff;
+    overflow: hidden;
+   height: 100%;
+   width: 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+padding-right: 100px;
+padding-bottom: 300px;
+
+
+
+}
+.section8main{
+overflow: hidden;
+background-color: #fff;
+height: 80vh;
+}
+.avatar:hover + .avatar{
+    scale: 1.5;
+    
+}
+
+.avatars{
+
+    --avatar-count:8;
+    --column-size:calc(var(--avatar-size) / 2);
+    --avatar-size:90px;
+    display: grid;
+    grid-template-columns: repeat(var(--avatar-count), var(--column-size));
+    transition: grid-template-columns 500ms;
+    padding-left: 100px;
+    
+
+
+
+   
+}
+@supports selector(:has(+ *)){
+    .avatar:hover + .avatar,
+    .avatar:has(+ .avatar:hover){
+        scale: 1.5;
+    }
+}
+.avatars:hover,
+.avatars:focus-within
+    {
+        --column-size:calc(var(--avatar-size) * 1);
+
+}
+
+
+
+
+.section8main h1{
+    color: #000;
+    font-weight: 600;
+    margin-bottom: 30px;
+    margin-top: -290px;
+    
+}
+.section8main p{
+    color: #000;
+    font-weight: 400;
+    font-size: 1.2rem;
+    margin-top: -15px;
+}
+.Section8btn:hover{
+    background-color: #000;
+    color: #fff;
+}
+.Section8btn{
+    border: 1.5px solid #000;
+    font-size: 1.4rem;
+    background-color: #fff;
+}
+
+.section8btnrow{
+   padding-top: 55px;
+   
+}

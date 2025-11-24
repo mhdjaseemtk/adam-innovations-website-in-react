@@ -1,0 +1,55 @@
+footer {
+  margin: 0;
+  padding: 0;
+    font-family: Rubik,Arial,sans-serif;
+      font-weight: 400;
+      font-size: 1rem;
+      
+      overflow: hidden;
+      color: #607289;
+  }
+  
+ footer h5 {
+      font-size: 1rem;
+      line-height: 1.375;
+    font-family: Rubik,Arial,sans-serif;
+      font-weight: 500;
+      color: #fff;
+  }
+  
+ footer a {
+    color: #ffffff92;
+    font-weight: 500;
+    text-decoration: none;
+    background-color: transparent;
+  }
+  
+ footer a:hover {
+    color: #007bff;
+    text-decoration: none;
+   
+  }
+  
+  footer {
+    background: #000;
+  }
+  .padd{
+    margin-left: 0px;
+  }
+  .footermain{
+    align-items: center;
+    overflow: hidden;
+    text-align: center;
+    height: 100%;
+    background-color: #000;
+  }
+  .footertext{
+    color:#fff;
+  }
+
+  .footericons i{
+    align-items: center;
+
+    gap: 20px;
+    
+  }

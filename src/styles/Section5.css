@@ -1,0 +1,57 @@
+.section5{
+background-color: #f5f5f5;
+overflow: hidden;
+font-family: var(--Poppins-font);
+
+}
+
+.section5text{
+    font-size: 1.3rem;
+    color: #000;
+}
+.section5 h1{
+    padding-left: 20px;
+    padding-top: 20px;
+    margin: 20px;
+    font-weight: 400;
+}
+.Section5btn{
+    border-radius: 0px;
+    border: 1px solid #0000007a;
+    font-size: medium;
+    background-color: #fff;
+    color: #000;
+    margin-top:20px;
+   
+}
+
+.Section5btn:hover{
+    background-color: #000;
+    color: #fff;
+}
+
+.section5btnrow{
+    height: 115px;
+}
+
+
+
+.section5cardimg{
+    transition: 0.7s;
+      
+    object-fit: cover;
+  
+}
+
+.section5cardimg:hover{
+    transform: scale(1.1);
+}
+
+
+.card-section5 {
+    position: relative;
+    
+    object-fit: cover;
+    overflow: hidden;
+  }
+  
