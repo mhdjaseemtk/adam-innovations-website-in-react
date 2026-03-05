@@ -52,7 +52,7 @@ function Header() {
         <Container>
           <Navbar.Brand>
             <Link to="/" className="logo">
-             <h1>Optimize</h1>
+             <h1>Admin innovation</h1>
             </Link>
           </Navbar.Brand>
           <Navbar.Toggle aria-controls="responsive-navbar-nav "/>
